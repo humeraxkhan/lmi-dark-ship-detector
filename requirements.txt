@@ -1,0 +1,5 @@
+websockets
+plotly
+dash
+dash-bootstrap-components
+pandas
